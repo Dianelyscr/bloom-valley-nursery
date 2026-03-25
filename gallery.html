@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - Bloom Valley Nursery</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="logo-container">
+        <img src="assets/logo.png" alt="Logo" class="logo" />
+      </div>
+      <nav class="navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="custom.html">Custom</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main>
+      <section class="gallery-hero-section">
+        <img
+          src="assets/hero-image.png"
+          alt="Fondo Galería"
+          class="gallery-hero-bg"
+        />
+
+        <div class="gallery-hero-content">
+          <h1 class="page-title-bold">THE GREENHOUSE COLLECTION</h1>
+          <span class="gallery-subtitle-light"
+            >2026 Season: Hand-picked greenery to transform your living spaces
+            into natural sanctuaries.</span
+          >
+        </div>
+      </section>
+
+      <section class="gallery-content-section">
+        <div class="gallery-main-container">
+          <div class="gallery-images-container">
+            <div class="gallery-image-wrapper">
+              <img
+                src="assets/ic6.png"
+                alt="Imagen 1"
+                class="gallery-rectangular-img"
+              />
+              <div class="plant-info">
+                <h3>String of Pearls</h3>
+                <p class="plant-category">Indoor Sanctuary</p>
+                <span class="plant-price">$45.00</span>
+              </div>
+            </div>
+            <div class="gallery-image-wrapper">
+              <img
+                src="assets/ic7.png"
+                alt="Imagen 2"
+                class="gallery-rectangular-img"
+              />
+              <div class="plant-info">
+                <h3>Aloe Plant</h3>
+                <p class="plant-category">Low Maintenance</p>
+                <span class="plant-price">$32.00</span>
+            </div>
+            </div>
+            <div class="gallery-image-wrapper">
+              <img
+                src="assets/ic8.png"
+                alt="Imagen 3"
+                class="gallery-rectangular-img"
+              />
+              <div class="plant-info">
+                <h3>SpiderPlant</h3>
+                <p class="plant-category">Tropical Beauty</p>
+                <span class="plant-price">$38.00</span>
+            </div>
+            </div>
+          </div>
+
+          <aside class="gallery-sidebar">
+            <div class="filter-controls">
+                <select id="category-filter" class="custom-select">
+                    <option value="all">All Categories</option>
+                    <option value="indoor">Indoor Sanctuary</option>
+                    <option value="outdoor">Valley Garden</option>
+                    <option value="succulents">Desert Blooms</option>
+                </select>
+    
+                <input type="text" id="search-input" class="custom-input" placeholder="Search plant name...">
+            </div>
+    
+            <div class="cart-actions-group">
+                <button id="btn-add-cart" class="btn-gallery-action add">Add to Cart</button>
+                <button id="btn-process-order" class="btn-gallery-action process">Process Order</button>
+                <button id="btn-clear-cart" class="btn-gallery-action clear">Clear Cart</button>
+            </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <p>
+          © 2026 <strong>Bloom Valley Nursery</strong>. All rights reserved.
+        </p>
+        <div class="subscribe-form">
+          <input type="email" placeholder="Your email..." id="footer-email" />
+          <button type="button" id="btn-subscribe" class="btn-action">
+            Subscribe
+          </button>
+        </div>
+        <div class="social-icons">
+          <a href="#"><img src="assets/fb-icon.png" alt="Facebook" /></a>
+          <a href="#"><img src="assets/in-icon.png" alt="Instagram" /></a>
+          <a href="#"><img src="assets/tw-icon.png" alt="X / Twitter" /></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
